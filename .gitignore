@@ -36,3 +36,6 @@ htmlcov/
 # Local database data
 data/
 postgres_data/
+
+# Test data
+samples/
